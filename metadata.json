@@ -1,0 +1,5 @@
+{
+  "name": "Mini Netlify",
+  "description": "A frontend deployment simulator that uses Gemini AI to generate realistic build logs and site previews based on uploaded files.",
+  "requestFramePermissions": []
+}
